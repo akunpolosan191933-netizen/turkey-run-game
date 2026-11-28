@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turkey Run: Thanksgiving Escape</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="1280" height="720"></canvas>
+        
+        <!-- HUD Overlay -->
+        <div id="hud" class="hidden">
+            <div class="hud-item" id="hud-score">Score: 0</div>
+            <div class="hud-item" id="hud-distance">0 m</div>
+            <div class="hud-item" id="hud-lives">❤️❤️❤️</div>
+            <div class="hud-item" id="hud-stage">Farmyard</div>
+            <div class="hud-controls">
+                <button id="pause-btn" class="hud-btn">Pause</button>
+                <button id="mute-btn" class="hud-btn">Mute</button>
+            </div>
+        </div>
+
+        <!-- Title Overlay -->
+        <div id="title-screen" class="overlay">
+            <div class="overlay-content">
+                <h1>Turkey Run</h1>
+                <h2>Thanksgiving Escape</h2>
+                <p>Run for your life! Dodge farm hazards, outrun the farmer, and reach 1,500m to freedom!</p>
+                <div class="instructions">
+                    <span><strong>SPACE / UP / W</strong>: Jump</span>
+                    <span><strong>DOWN / S</strong>: Duck</span>
+                    <span><strong>P</strong>: Pause</span>
+                    <span><strong>M</strong>: Mute</span>
+                </div>
+                <button id="start-btn" class="primary-btn">Start Escape</button>
+            </div>
+        </div>
+
+        <!-- Pause Overlay -->
+        <div id="pause-screen" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>Game Paused</h2>
+                <button id="resume-btn" class="primary-btn">Resume</button>
+            </div>
+        </div>
+
+        <!-- End Game Overlay -->
+        <div id="end-screen" class="overlay hidden">
+            <div class="overlay-content">
+                <h2 id="end-title">Game Over</h2>
+                <p id="end-message">The farmer caught you!</p>
+                <div id="final-stats">
+                    <p id="final-score">Score: 0</p>
+                    <p id="final-distance">Distance: 0m</p>
+                </div>
+                <button id="restart-btn" class="primary-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
